@@ -1,5 +1,5 @@
 # Mark Lau
-## by Hongjie Huang
+### by Hongjie Huang
 <img align="left" src="https://www.ojjdp.gov/archives/newsletter/248633/images/SF_2%20photo.jpg">
 
 <p> Mark is a 16 years old high school Junior living in Queens. He works part-time in the weekend at a restaurant with a daily paycheck of $110. He has a younger brother that is four years younger than him and they often play sports and games together. Mark likes to
