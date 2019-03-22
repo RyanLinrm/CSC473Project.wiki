@@ -85,7 +85,7 @@
 
 10. As a user of the game, I want to be able to unlock customization options for my units and my base so I can add flair to my game and show off what I unlocked to my opponents.
 
-##Michael Richards:
+## Michael Richards:
 
 1. As a user, I want non-repetitive game play so that I can enjoy the game for a longer period of time
 
