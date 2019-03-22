@@ -23,7 +23,7 @@ Therefore, as a potential customer, he wants a game that provides quick access s
 
 # John Parvz
 ### by Nabhan Maswood
-<img align="left" src="https://i.imgur.com/vizX9Y7.png">
+<img align="left" src="https://i.imgur.com/vizX9Y7.png" width="200">
 <p>John Parvz is a 23 year old male who lives in The Bronx in New York. He lives in a apartment with 2 roommates. He commutes using the subway down to Manhattan to work at his job as a front end web developer. He often plays games with his college friends and roommates. John is a very competitive person who often puts all his time into different tasks trying to get better and better. His hobbies and interests are watching television, watching sports, and playing video games.</p>
 <p>John's day starts out with waking up at 8 AM getting ready and walking towards the subway to go to his work. He spends his day at work and comes back home at 6pm. He goes home and watches the office on Netflix while eating. After that he usually goes and starts playing some games online. He often plays some games between studying time where he learns things related and would help with his job. </p>
 <p>John constantly likes to look for new games to play online. He loves the feeling of completing 100% of a game and being the best at it. He loves browser based games but is often frustrated at the lack of leveling systems and reputability many multiplayer games have. He also gets very annoyed when many games don't have a way to communicate with other players. </p>
