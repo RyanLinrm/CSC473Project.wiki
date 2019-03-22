@@ -47,7 +47,7 @@
 
 2. As a user of the game, I want to be able to use my google or facebook account to create an account for the game so that I can easily log in without having to remember another password and username. 
 
-3. As a student user, I want to be able to invite my friends to a game lobby so that I can challenge them to the game and see which one of our friends are the best at the game. 
+3. As a student user, I want to be able to invite my friends to a game lobby so that I can challenge them to the game and see which one of our friends is the best at the game. 
 
 4. As a competitive player of the game, I want the game to have a practice mode, that has all features and mechanics unlocked immediately so that I can learn all the mechanics, get familiar with certain abilities and be able to further improve my skill at the game. 
 
