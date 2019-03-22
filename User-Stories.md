@@ -40,3 +40,27 @@
 9. As a guardian of the young user, I want the game to have some sort of educational elements in the game, so my child can learn stuff beside just addicted to the game.
 
 10. As an user, I want to have an interesting map or playground that has game related event going on. Therefore, the game won’t get bored too fast.
+
+## Nabhan Maswood:
+
+1. As a user of this game, I want to be able to communicate with other players through text, so I can react to gameplay and thank my opponents for a good game. 
+
+2. As a user of the game, I want to be able to use my google or facebook account to create an account for the game so that I can easily log in without having to remember another password and username. 
+
+3. As a student user, I want to be able to invite my friends to a game lobby so that I can challenge them to the game and see which one of our friends are the best at the game. 
+
+4. As a competitive player of the game, I want the game to have a practice mode, that has all features and mechanics unlocked immediately so that I can learn all the mechanics, get familiar with certain abilities and be able to further improve my skill at the game. 
+
+5. As a user of this game, I want to have to have a leveling system in the game so that I have a reason to keep coming back and a goal to set myself towards when playing. 
+
+6. As a brand new user, I want to have a tutorial mode showing me how to play the game so that I can easily and quickly learn the mechanics so I can jump into public multiplayer matches. 
+
+7. As a user of this game, I want to be able to view screenshots that I have taken during the game so that I can have a record of the memorable plays or victories that I earn while playing the game. 
+
+8. As an admin, I want to be able to ban players who have been reported so that I can stop cheaters ruining the game for other players.
+
+9. As a student user, I want to be able to spectate my friends games so that I can watch them while waiting for them to finish so we can play. 
+
+10. As a user of this game, I want to be able to play against bots in public matches so that I can still get the experience of a multiplayer game when no ones is online and the game doesn’t feel dead. 
+
+
