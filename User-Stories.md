@@ -85,5 +85,26 @@
 
 10. As a user of the game, I want to be able to unlock customization options for my units and my base so I can add flair to my game and show off what I unlocked to my opponents.
 
+##Michael Richards:
+
+1. As a user, I want non-repetitive game play so that I can enjoy the game for a longer period of time
+
+2. As a user of the game I want to be able to look at the stats of the opponents that I am playing with so that I can adequately assess the level of competition
+
+3. As a user I want a mode where I can be placed in a match with opposition that are as close as possible to my rank
+
+4. As a user I want to be able to report players that either use offense term to me in the chat or are cheating so the admins can look at the account
+
+5. As a user I want to be able to leave a lobby without having to reload the entire webpage
+
+6. As a user I want to have a private game mode where only my friends or invited users can join me
+
+7. As an admin of the game i want to be able to be able to shutdown the game so that I can easily add future modifications
+
+8. As a user i want to be able to send gifts or items to friends that i’ve bought or earned  
+ 
+9. As a user i want to be given the option to have a paid subscription service where it removes all the ads in the game
+
+10. As a user I want to be able to make in game purchases to make that don’t necessarily make it a pay to win kind of game
 
 
