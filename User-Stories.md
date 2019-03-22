@@ -1,4 +1,4 @@
-## User Stories by Hongjie Huang
+## Hongjie Huang
 1. As a user of the game, I want to play multiple characters in the game so that I can be more entertained and will not be boring so quickly with just one single character.
 
 2. As a user of the game, I want the game to have multiple level stages, so that I can enjoy the process of completing each level.
