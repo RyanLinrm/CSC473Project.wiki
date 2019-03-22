@@ -61,6 +61,29 @@
 
 9. As a student user, I want to be able to spectate my friends games so that I can watch them while waiting for them to finish so we can play. 
 
-10. As a user of this game, I want to be able to play against bots in public matches so that I can still get the experience of a multiplayer game when no ones is online and the game doesn’t feel dead. 
+10. As a user of this game, I want to be able to play against bots in public matches so that I can still get the experience of a multiplayer game when no ones is online and the game doesn’t feel dead.
+
+
+## Adam McKoy:
+1. As an admin, I want to be able to suspend a player’s account so I can limit harmful behavior such as hacking or using bad language towards other players.
+
+2. As a user of the game, I want to have a timer at the top of the screen so I can see how the time it took me to win a game compared to other players.
+
+3. As a user of the game, I want to be able to add friends so I can see if they are online and available to play.
+
+4. As an admin, I want to track the time spent on the game by all of the users as well as the date they last played so I can see if players are committed to the game.
+
+5. As a user of the game, I want to have a public profile that keeps track of stats like games played, enemies defeated, etc. so that I, as well as others, could gauge my experience with the game.
+
+6. As a user of the game, I want to be able to create a clan or club with other users so I could feel more connected to my friends who also play this game.
+
+7. As a user of the game, I want to be matched against users with an experience level similar to mine so the matches will not be too easy or too hard.
+
+8. As a user of the game, I want to be able to choose from different classes with unique features so that there is variety within a match and I would have to play around the strengths and weaknesses of my opponent’s class.
+
+9. As a user of the game, I want to report bugs and glitches to the developers so they could quickly resolve them and improve my game experience.
+
+10. As a user of the game, I want to be able to unlock customization options for my units and my base so I can add flair to my game and show off what I unlocked to my opponents.
+
 
 
