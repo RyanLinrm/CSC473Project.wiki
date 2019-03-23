@@ -2,9 +2,9 @@
 ### by Hongjie Huang
 <img align="left" src="https://www.ojjdp.gov/archives/newsletter/248633/images/SF_2%20photo.jpg">
 
-<p> Mark is a 16 years old high school Junior living in Queens. He works part-time in the weekend at a restaurant with a daily paycheck of $110. He has a younger brother that is four years younger than him and they often play sports and games together. Mark likes to
-play video games, and he would like to major in Computer Science during college. 
-<p> In a non-working day, Mark will watch some videos and play some online games or mobile games, since he does not want to spend too much time for pc games so that he can study for the most of time. Mark likes fun and casual game, especially those that you need some strategies and skills in order to play well. He is tired of the game that is already existed, and he thinks many of the games are lacking strategies. He is looking for something new that can be accessed easily and he can enjoy with his brother and other friends.
+<p> Mark is a 16 years old high school Junior living in Queens. He works part-time in the weekend at a restaurant with a daily paycheck of $110. He has a younger brother that is four years younger than him and they often play sports and games together. He is the head of the board game club in his school and he likes to play all kind of board games and card games with other people. Of course, like many other teenagers, Mark likes to
+play video games in different platforms, however, since he would like to major in Computer Science during college, and in order to get in the college he dreams about, he decided to quit playing many games he used to play and focus on study. 
+<p> In a non-working day, Mark will watch some videos and play some online games or mobile games, since he does not want to spend too much time for pc games so that he can study for the most of time. Mark is the type of student where other people think he does not spend a lot of time studying for the exam but still get a good grade, however, the truth is that Mark knows how to balance his school life and other activities Mark likes fun and casual game, especially those that you need some strategies and skills in order to play well. He is tired of the game that is already existed, and he thinks many of the games are lacking strategies. He is looking for something new that can be accessed easily and he can enjoy with his brother and other friends.
 
 # Feng Lu
 ### by Runmin Lin
