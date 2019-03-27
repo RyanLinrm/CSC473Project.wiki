@@ -63,6 +63,10 @@
 
 10. As a user of this game, I want to be able to play against bots in public matches so that I can still get the experience of a multiplayer game when no ones is online and the game doesn’t feel dead.
 
+11. As a user of this game, I want to have a player profile page so that I can view the history of my games and the stats in the game.
+
+
+
 
 ## Adam McKoy:
 1. As an admin, I want to be able to suspend a player’s account so I can limit harmful behavior such as hacking or using bad language towards other players.
