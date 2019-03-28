@@ -19,6 +19,7 @@
 
 10. As a user of the game, I want to save my progress in the game, so I do not need to restart every time and can continue playing the game with the items I already earned.
 
+11. As a user of the game, I want to see the gaming process in a minimap so that I can keep track of the other players’ activities to play better.
 
 ## Runmin Lin:
 1. As a player of this game, I would like to compete or co-up with other players so we can enjoy the game together and it makes the gaming experience more intensive.
