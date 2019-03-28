@@ -3,7 +3,7 @@
 
 2. As a user of the game, I want the game to have multiple level stages, so that I can enjoy the process of completing each level.
 
-3. As a user of the game, I want the units to have different abilities, so that I use them in the game accordingly to have more joys and apply more strategies.
+3. As a user of the game, I want the game to have different units with different abilities, so that I use them in the game accordingly to have more joys and apply more strategies.
 
 4. As a user of the game, I want the game to display the scores by killing energy units or collecting coins, so that I can keep track of how good I am.
 
