@@ -21,6 +21,9 @@
 
 11. As a user of the game, I want to see the gaming process in a minimap so that I can keep track of the other players’ activities to play better.
 
+12. As a user of the game, I want the characters and units to have different kind of ability animations, so that they will look more different and provide a better Visual enjoyment.
+
+
 ## Runmin Lin:
 1. As a player of this game, I would like to compete or co-up with other players so we can enjoy the game together and it makes the gaming experience more intensive.
 
