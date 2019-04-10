@@ -23,6 +23,7 @@
 
 12. As a user of the game, I want the characters and units to have different kind of ability animations, so that they will look more different and provide a better Visual enjoyment.
 
+13. As a user of the game, I want to game to be as fast and stable as possible, so that I do not need to worry too much about the latency issues and play a fair game.
 
 ## Runmin Lin:
 1. As a player of this game, I would like to compete or co-up with other players so we can enjoy the game together and it makes the gaming experience more intensive.
