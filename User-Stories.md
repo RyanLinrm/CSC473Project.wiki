@@ -25,6 +25,10 @@
 
 13. As a user of the game, I want to game to be as fast and stable as possible, so that I do not need to worry too much about the latency issues and play a fair game.
 
+14.As a player of the game, I want to start the game even if we do not have full players, so I do not need to waste time waiting for other players.
+
+15.As a user of the game, I want my units to have some kind of moving and attacking behavior, so I do not need to worry about their actions, and they can help me to win the game.
+
 ## Runmin Lin:
 1. As a player of this game, I would like to compete or co-up with other players so we can enjoy the game together and it makes the gaming experience more intensive.
 
