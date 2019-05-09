@@ -8,4 +8,6 @@
 ### [Status meeting #4](https://drive.google.com/file/d/1RC5y6Gnau6oJSY3Hclt5wMsufBEER0Pj/view?usp=sharing)
 # Week 5
 ### [Status meeting #5](https://drive.google.com/file/d/1EyrLODNhpkOwZq3r-zxaDpPnVk_VOXku/view?usp=sharing)
+# Week 6
+### [Status meeting #6](https://drive.google.com/file/d/1dCSFEvYN42Glv3jQUOjXsj2ecaBHDyrz/view?usp=sharing)
 
