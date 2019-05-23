@@ -1,0 +1,7 @@
+In this project, beside using firebase for the multiplayer part, we also handle the authentication, game user info storage, and deployment by using [AWS](https://aws.amazon.com/cn/) backend resources. 
+
+For authentication we use [AWS Amplify](https://aws.amazon.com/cn/amplify/) with default AWS services configuration, thus we have the basic login and sign up functionalities. Also with the help of [Amazon Cognito](https://aws.amazon.com/cn/cognito/) user pool, we can set up the register verification through email, password rule, and store basic user data such as unique id, username, and password.
+
+For other game related user information such as best score, last game socre, and character type played. We use Appsync and graphQL schema to create methods of saving user default info into [DynamoDB](https://aws.amazon.com/cn/dynamodb/) when he or she first login, query out user info for leaderboard, and mutation method on saving score and character played. Therefore, we also have a dynamoDB table called gameUsers to store all the necessary information.
+
+For deployment of the site, we also use AWS Amplify which provide a really simple and fast way to deploy our site. All we have to do is just provide the github repo, Amplify will help to build the front-end and back-end and deploy the site for us automatically. Therefore, we create a new branch for the purpose of hosting the site, and the deployed site will be updated after we merge into the branch.
