@@ -32,3 +32,6 @@ export default fbConfig;
 
 * With this file in the src directory the game should be able to connect and communciate with the database. 
 
+# firebase-config.js in the github
+
+The firebase-config.js is in the github with the api keys to our main database that is used for the deployed version of this game. This is required because every client needs this api keys and it is essentially public information and is necessary to be exposed to the client. The key just identifies the database to the google servers so that the application can work with the database.
