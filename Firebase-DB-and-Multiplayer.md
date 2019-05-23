@@ -10,4 +10,6 @@ For example each game is associated with a gameroomID which is the basis of the 
 
 So when each player is in the game the logic in PlaySceneMultiplayer creates event listeners which get called whenever properties in the actual database get changed. For example if the x property of a player gets changed then in PlaySceneMultiplayer.js every player that corresponds to the id that changed is moved to the associated x value. 
 
+Every player updates the database with their movement, health and attacking ability. Then when this gets updated it then gets displayed on every players screen. 
+
 Other properties such as if the game is going if a tower still exists is also kept track and synchronized using this database. 
