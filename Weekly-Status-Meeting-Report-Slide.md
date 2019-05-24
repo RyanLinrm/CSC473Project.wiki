@@ -12,4 +12,5 @@
 ### [Status meeting #6](https://drive.google.com/file/d/1dCSFEvYN42Glv3jQUOjXsj2ecaBHDyrz/view?usp=sharing)
 # Week 7
 ### [Status meeting #7](https://drive.google.com/file/d/1LFEWIcjhUVFmDRbf-4mPuENMZIYX0ujY/view?usp=sharing)
-
+# Week 8 (Final Meeting)
+### [Final meeting](https://drive.google.com/file/d/1YPxbvU8509_6e6xbiWnV-XJdy2CIbIaa/view?usp=sharing)
